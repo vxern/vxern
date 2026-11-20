@@ -1,16 +1,14 @@
 # <p align="left"><img src="https://github.com/user-attachments/assets/2fa8fccb-92f7-4af2-8f83-3e14124518ad" width="40" /></p><p align="center">vxern<br><sup><sub><sup>Dorian Mateusz Oszczęda</sup></sub></sup></p><p align="right"><img src="https://github.com/user-attachments/assets/2fa8fccb-92f7-4af2-8f83-3e14124518ad" width="40" /></p>
 
-### I'm working on:
+### Projects
+- [Logos](https://discord.com/discovery/applications/902895279236333590), the application for language-learning communities on Discord.
 - [silesian.eu](https://silesian.eu), the aggregator for Silesian dictionaries.
 - [Translating Minecraft](https://crowdin.com/project/minecraft) into Central and Opole Silesian.
-
-### I've previously worked on:
 - [Translating Allumeria](https://store.steampowered.com/app/3516590/Allumeria/) into Polish.
 - [Proofreading Ślōnski Gothic](https://slaskigothic.pl/) in Silesian.
 - [Learn Romanian](https://learnromanian.co.uk/socials/discord), the largest community on Discord dedicated to learning the Romanian language.
 - [learnromanian.co.uk](https://learnromanian.co.uk), a collection of resources to learn Romanian.
 - **Rost**, the community bot managing <u>Learn Romanian</u>.
-- **Logos**, the application for language-learning communities on Discord.
 
 ### Author of:
 - [`synadart`](https://github.com/vxern/synadart) - 🧠 A simple, fully documented neural network library.
