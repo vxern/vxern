@@ -1,7 +1,7 @@
 # <p align="left"><img src="https://github.com/user-attachments/assets/2fa8fccb-92f7-4af2-8f83-3e14124518ad" width="40" /></p><p align="center">vxern<br><sup><sub><sup>Dorian Mateusz Oszczęda</sup></sub></sup></p><p align="right"><img src="https://github.com/user-attachments/assets/2fa8fccb-92f7-4af2-8f83-3e14124518ad" width="40" /></p>
 
 ### Projects
-- [Logos](https://discord.com/discovery/applications/902895279236333590), the application for language-learning communities on Discord.
+- [Logos](https://logosbot.app), the application for language-learning communities on Discord.
 - [silesian.eu](https://silesian.eu), the aggregator for Silesian dictionaries.
 - [Translating Minecraft](https://crowdin.com/project/minecraft) into Central and Opole Silesian.
 - [Translating Allumeria](https://store.steampowered.com/app/3516590/Allumeria/) into Polish.
